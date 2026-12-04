@@ -69,3 +69,4 @@ Con una cuenta gratuita de GitHub, el repositorio debe ser **público** para usa
 - **"No hay conexión con el servidor"**: la implementación no quedó con acceso **Cualquier usuario**, o la URL no es la que termina en `/exec`.
 - **"El servidor aún no está configurado"**: falta ejecutar `instalar`.
 - **Olvidó la contraseña del administrador**: borrar su fila en la pestaña `Usuarios` y ejecutar `instalar` de nuevo.
+- ....
